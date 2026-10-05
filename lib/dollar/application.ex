@@ -11,6 +11,7 @@ defmodule Dollar.Application do
       DollarWeb.Telemetry,
       {DNSCluster, query: Application.get_env(:dollar, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: Dollar.PubSub},
+      Dollar.Repo,
       # Start a worker by calling: Dollar.Worker.start_link(arg)
       # {Dollar.Worker, arg},
       # Start to serve requests, typically the last entry
